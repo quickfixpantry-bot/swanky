@@ -1,0 +1,82 @@
+{
+    "site": {
+        "name": "SwankyBoyz",
+        "url": "https://swankyboyz.com",
+        "description": "Premium men's lifestyle and grooming guide",
+        "email": "contact@swankyboyz.com"
+    },
+    "features": {
+        "analytics": false,
+        "aiTools": true,
+        "emailCapture": true,
+        "cookieConsent": true
+    },
+    "analytics": {
+        "gtagId": "",
+        "plausible": false
+    },
+    "apiKeys": {
+        "openai": "",
+        "mailchimp": "",
+        "stripe": ""
+    },
+    "affiliate": {
+        "defaultPrograms": ["amazon", "shareASale", "cj", "awin"],
+        "disclosureText": {
+            "short": "This post contains affiliate links. We may earn a commission at no extra cost to you.",
+            "full": "SwankyBoyz participates in various affiliate marketing programs, which means we may get paid commissions on editorially chosen products purchased through our links to retailer sites. We only recommend products we believe in and use ourselves."
+        },
+        "amazonAssociatesId": "",
+        "cjPublisherId": "",
+        "shareASaleId": "",
+        "awinPublisherId": ""
+    },
+    "email": {
+        "mailchimpApiKey": "",
+        "mailchimpListId": "",
+        "leadMagnets": [
+            {
+                "title": "The Gentleman's Grooming Guide",
+                "description": "Complete 30-page guide to premium grooming",
+                "downloadUrl": "/downloads/grooming-guide.pdf"
+            }
+        ]
+    },
+    "social": {
+        "facebook": "",
+        "twitter": "",
+        "instagram": "",
+        "pinterest": "",
+        "youtube": ""
+    },
+    "monetization": {
+        "enableAds": false,
+        "adNetworks": [],
+        "sponsorships": {
+            "enabled": false,
+            "rates": {
+                "sponsored_post": 500,
+                "product_review": 300,
+                "banner_ad": 200
+            }
+        }
+    },
+    "ai": {
+        "contentGeneration": {
+            "enabled": true,
+            "prompts": {
+                "article": "Write a comprehensive article about {topic} targeted at premium men's lifestyle audience. Include product recommendations, expert insights, and actionable advice. Target length: {wordCount} words.",
+                "review": "Write a detailed product review for {product} focusing on quality, performance, value, and suitability for our premium male audience. Include pros, cons, and alternatives.",
+                "meta": "Generate SEO-optimized meta title (max 60 chars) and description (max 155 chars) for an article about {topic}."
+            }
+        },
+        "imageGeneration": {
+            "enabled": true,
+            "templates": {
+                "hero": "Professional lifestyle photography showing {subject}, premium quality, masculine aesthetic, clean background",
+                "product": "Product photography of {product}, premium lighting, professional studio setup, masculine aesthetic",
+                "social": "Social media ready image about {topic}, masculine design, premium feel, optimized for {platform}"
+            }
+        }
+    }
+}

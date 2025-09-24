@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - SwankyBoyz</title>
+    <meta name="description" content="The page you're looking for couldn't be found. Explore our premium men's lifestyle and grooming content instead.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="logo">SwankyBoyz</a>
+                <div class="nav-menu" id="navMenu">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/categories/grooming/" class="nav-link">Grooming</a>
+                    <a href="/categories/style/" class="nav-link">Style</a>
+                    <a href="/categories/tech/" class="nav-link">Tech</a>
+                    <a href="/categories/lifestyle/" class="nav-link">Lifestyle</a>
+                    <a href="/about/" class="nav-link">About</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 404 Content -->
+    <section class="error-page">
+        <div class="container">
+            <div class="error-content">
+                <h1>404</h1>
+                <h2>Page Not Found</h2>
+                <p>The page you're looking for seems to have taken an unscheduled vacation. Let's get you back to the good stuff.</p>
+                
+                <div class="error-actions">
+                    <a href="/" class="cta-button primary">Go Home</a>
+                    <button onclick="history.back()" class="cta-button secondary">Go Back</button>
+                </div>
+                
+                <!-- Search -->
+                <div class="error-search">
+                    <h3>Looking for something specific?</h3>
+                    <form class="search-form" onsubmit="performSearch(event)">
+                        <input type="text" placeholder="Search articles..." class="search-input" id="errorSearch">
+                        <button type="submit" class="cta-button primary">Search</button>
+                    </form>
+                </div>
+                
+                <!-- Popular Content -->
+                <div class="popular-content">
+                    <h3>Popular Articles</h3>
+                    <div class="popular-links">
+                        <a href="/posts/best-travel-shavers-2025/" class="popular-link">
+                            <span>Best Travel Shavers for Men 2025</span>
+                        </a>
+                        <a href="/posts/luxury-skincare-men-over-30/" class="popular-link">
+                            <span>Top 7 Luxury Skincare Picks for Men Over 30</span>
+                        </a>
+                        <a href="/posts/wireless-noise-cancelling-earbuds-guide/" class="popular-link">
+                            <span>Ultimate Guide to Wireless Noise-Cancelling Earbuds</span>
+                        </a>
+                        <a href="/posts/best-minimalist-wallets/" class="popular-link">
+                            <span>Best Minimalist Wallets: Slim, Secure & Stylish</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Categories -->
+                <div class="error-categories">
+                    <h3>Explore by Category</h3>
+                    <div class="category-links">
+                        <a href="/categories/grooming/" class="category-link">
+                            <span>Grooming</span>
+                        </a>
+                        <a href="/categories/style/" class="category-link">
+                            <span>Style</span>
+                        </a>
+                        <a href="/categories/tech/" class="category-link">
+                            <span>Tech</span>
+                        </a>
+                        <a href="/categories/lifestyle/" class="category-link">
+                            <span>Lifestyle</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SwankyBoyz</h3>
+                    <p>Premium men's lifestyle and grooming guide for the modern gentleman.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="/categories/grooming/">Grooming</a></li>
+                        <li><a href="/categories/style/">Style</a></li>
+                        <li><a href="/categories/tech/">Tech</a></li>
+                        <li><a href="/categories/lifestyle/">Lifestyle</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li>
+                        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="/feed.xml" aria-label="RSS Feed">📡</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SwankyBoyz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/assets/js/main.js"></script>
+    
+    <script>
+        function performSearch(event) {
+            event.preventDefault();
+            const query = document.getElementById('errorSearch').value;
+            if (query.trim()) {
+                // Redirect to homepage with search query
+                window.location.href = `/?search=${encodeURIComponent(query)}`;
+            }
+        }
+    </script>
+    
+    <style>
+        .error-page {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 2rem 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .error-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .error-content h1 {
+            font-size: clamp(4rem, 8vw, 8rem);
+            color: var(--primary-gold);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-heading);
+        }
+        
+        .error-content h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-black);
+        }
+        
+        .error-content p {
+            font-size: 1.125rem;
+            color: var(--medium-gray);
+            margin-bottom: 2rem;
+        }
+        
+        .error-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+        
+        .error-search {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .error-search h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-black);
+        }
+        
+        .search-form {
+            display: flex;
+            gap: 0.5rem;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+        .search-input {
+            flex: 1;
+            padding: 0.75rem;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        
+        .popular-content, .error-categories {
+            margin-bottom: 2rem;
+        }
+        
+        .popular-content h3, .error-categories h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-black);
+        }
+        
+        .popular-links, .category-links {
+            display: grid;
+            gap: 0.5rem;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+        .popular-link, .category-link {
+            display: block;
+            padding: 0.75rem 1rem;
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--primary-black);
+            transition: all 0.2s ease;
+        }
+        
+        .popular-link:hover, .category-link:hover {
+            background: var(--secondary-gold);
+            border-color: var(--primary-gold);
+            transform: translateY(-1px);
+        }
+        
+        @media (max-width: 768px) {
+            .error-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .search-form {
+                flex-direction: column;
+            }
+        }
+    </style>
+</body>
+</html>

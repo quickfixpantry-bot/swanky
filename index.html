@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwankyBoyz - Premium Men's Lifestyle & Grooming Guide</title>
+    <meta name="description" content="Discover premium men's grooming, style, and lifestyle essentials. Expert reviews, buying guides, and curated product recommendations for the modern gentleman.">
+    <meta name="keywords" content="men's grooming, premium lifestyle, luxury men's products, style guide, grooming tips">
+    <link rel="canonical" href="https://swankyboyz.com/">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="SwankyBoyz - Premium Men's Lifestyle & Grooming Guide">
+    <meta property="og:description" content="Discover premium men's grooming, style, and lifestyle essentials. Expert reviews and curated product recommendations.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://swankyboyz.com/">
+    <meta property="og:image" content="https://swankyboyz.com/assets/images/og-image.webp">
+    <meta property="og:site_name" content="SwankyBoyz">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SwankyBoyz - Premium Men's Lifestyle & Grooming Guide">
+    <meta name="twitter:description" content="Discover premium men's grooming, style, and lifestyle essentials.">
+    <meta name="twitter:image" content="https://swankyboyz.com/assets/images/og-image.webp">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Critical CSS -->
+    <style>
+        /* Critical CSS inline for fastest rendering */
+        :root {
+            --primary-black: #1a1a1a;
+            --primary-gold: #d4af37;
+            --secondary-gold: #f4e7b8;
+            --pure-white: #ffffff;
+            --light-gray: #f8f9fa;
+            --medium-gray: #6c757d;
+            --dark-gray: #343a40;
+            --font-primary: 'Inter', sans-serif;
+            --font-heading: 'Playfair Display', serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-primary);
+            line-height: 1.6;
+            color: var(--primary-black);
+            background-color: var(--pure-white);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .header {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #e9ecef;
+            z-index: 1000;
+        }
+        
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--primary-black);
+            text-decoration: none;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--primary-black) 0%, #2c2c2c 100%);
+            color: var(--pure-white);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+    </style>
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+    
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Website",
+        "name": "SwankyBoyz",
+        "description": "Premium men's lifestyle and grooming guide",
+        "url": "https://swankyboyz.com",
+        "publisher": {
+            "@type": "Organization",
+            "name": "SwankyBoyz",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://swankyboyz.com/assets/images/logo.png"
+            }
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://swankyboyz.com/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="logo">SwankyBoyz</a>
+                <div class="nav-menu" id="navMenu">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/categories/grooming/" class="nav-link">Grooming</a>
+                    <a href="/categories/style/" class="nav-link">Style</a>
+                    <a href="/categories/tech/" class="nav-link">Tech</a>
+                    <a href="/categories/lifestyle/" class="nav-link">Lifestyle</a>
+                    <a href="/about/" class="nav-link">About</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Elevate Your Style Game</h1>
+            <p>Discover premium grooming essentials, style guides, and lifestyle products curated for the modern gentleman who demands excellence.</p>
+            <div class="hero-cta">
+                <a href="#featured-articles" class="cta-button primary">Explore Articles</a>
+                <a href="/categories/" class="cta-button secondary">Browse Categories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Articles -->
+    <section id="featured-articles" class="featured-articles">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Articles</h2>
+                <p>Our latest expert reviews and buying guides</p>
+            </div>
+            
+            <div class="articles-grid">
+                <article class="article-card featured">
+                    <div class="card-image">
+                        <img src="/assets/images/travel-shavers-hero.webp" 
+                             alt="Best travel shavers for men"
+                             loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Grooming</div>
+                        <h3><a href="/posts/best-travel-shavers-2025/">Best Travel Shavers for Men 2025 — Compact Grooming for the Road</a></h3>
+                        <p>Discover the top travel-friendly electric shavers that deliver professional results wherever your journey takes you.</p>
+                        <div class="card-meta">
+                            <time datetime="2024-12-19">Dec 19, 2024</time>
+                            <span class="read-time">8 min read</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="card-image">
+                        <img src="/assets/images/luxury-skincare-hero.webp" 
+                             alt="Top luxury skincare for men over 30"
+                             loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Grooming</div>
+                        <h3><a href="/posts/luxury-skincare-men-over-30/">Top 7 Luxury Skincare Picks for Men Over 30</a></h3>
+                        <p>Premium skincare essentials that address the unique needs of mature men's skin.</p>
+                        <div class="card-meta">
+                            <time datetime="2024-12-18">Dec 18, 2024</time>
+                            <span class="read-time">10 min read</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="card-image">
+                        <img src="/assets/images/wireless-earbuds-hero.webp" 
+                             alt="Best wireless noise-cancelling earbuds"
+                             loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Tech</div>
+                        <h3><a href="/posts/wireless-noise-cancelling-earbuds-guide/">The Ultimate Guide to Wireless Noise-Cancelling Earbuds</a></h3>
+                        <p>Compare the top 5 wireless earbuds for travel, work, and everyday use.</p>
+                        <div class="card-meta">
+                            <time datetime="2024-12-17">Dec 17, 2024</time>
+                            <span class="read-time">12 min read</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="card-image">
+                        <img src="/assets/images/minimalist-wallets-hero.webp" 
+                             alt="Best minimalist wallets for men"
+                             loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Style</div>
+                        <h3><a href="/posts/best-minimalist-wallets/">Best Minimalist Wallets: Slim, Secure & Stylish Picks</a></h3>
+                        <p>Discover slim wallets that combine security, style, and functionality.</p>
+                        <div class="card-meta">
+                            <time datetime="2024-12-16">Dec 16, 2024</time>
+                            <span class="read-time">7 min read</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="card-image">
+                        <img src="/assets/images/evening-fragrance-hero.webp" 
+                             alt="How to choose the perfect evening fragrance"
+                             loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Lifestyle</div>
+                        <h3><a href="/posts/perfect-evening-fragrance-guide/">How to Choose the Perfect Evening Fragrance — 2025 Buying Guide</a></h3>
+                        <p>Master the art of selecting sophisticated fragrances for every occasion.</p>
+                        <div class="card-meta">
+                            <time datetime="2024-12-15">Dec 15, 2024</time>
+                            <span class="read-time">9 min read</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay in the Know</h2>
+                <p>Get weekly updates on the latest grooming trends, product reviews, and exclusive deals.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required class="email-input">
+                    <button type="submit" class="cta-button primary">Subscribe</button>
+                </form>
+                <p class="newsletter-disclaimer">No spam, unsubscribe anytime. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SwankyBoyz</h3>
+                    <p>Premium men's lifestyle and grooming guide for the modern gentleman.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="/categories/grooming/">Grooming</a></li>
+                        <li><a href="/categories/style/">Style</a></li>
+                        <li><a href="/categories/tech/">Tech</a></li>
+                        <li><a href="/categories/lifestyle/">Lifestyle</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li>
+                        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="/feed.xml" aria-label="RSS Feed">📡</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SwankyBoyz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent -->
+    <div id="cookieConsent" class="cookie-consent hidden">
+        <div class="cookie-content">
+            <p>We use cookies to enhance your experience and analyze our traffic. <a href="/privacy-policy/">Learn more</a></p>
+            <div class="cookie-buttons">
+                <button id="acceptCookies" class="cta-button small">Accept</button>
+                <button id="declineCookies" class="cta-button small secondary">Decline</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>
